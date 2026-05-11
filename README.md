@@ -6,4 +6,4 @@ Demostrar como colocar párrafo en los laterales de una página A4.
 __run.sh__
 
 Can be used to run code on Mac. 
-
+Se puede utilizar para lanzar el código en Mac.
