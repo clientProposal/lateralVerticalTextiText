@@ -1,7 +1,7 @@
 __Objective/Objetivo__
 
 Demonstrate how to place paragraphs on either side of an A4 page. 
-Demostrar como colocar párrafo en los laterales de una página A4.
+Demostrar como colocar los párrafos en los laterales de una página A4.
 
 __run.sh__
 
